@@ -1,0 +1,5 @@
+title: From commit to production
+theme: grape
+Commit -> Build -> Test (gate) -> Staging -> Approve (gate) -> Production (main)
+Test -> Commit: fix and retry
+Approve (gate): a person says yes
