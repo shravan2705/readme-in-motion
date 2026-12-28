@@ -1,0 +1,7 @@
+title: An AI agent with a gate on both sides
+User (person) -> Input gate -> AI agent -> Output gate -> Answer
+Web page (outside) -x Input gate: hidden instructions
+AI agent <-> Tools (store)
+Input gate (gate): checks what goes in
+Output gate (gate): checks what comes out
+AI agent (main)

@@ -1,0 +1,15 @@
+{
+  "name": "readme-in-motion",
+  "version": "1.0.0",
+  "description": "Type arrows or paste Mermaid, and get an animated diagram that plays inside a GitHub README.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:shravan2705/readme-in-motion",
+  "homepage": "https://shravan2705.github.io/readme-in-motion/",
+  "keywords": ["readme", "diagram", "animated", "svg", "mermaid", "github"],
+  "exports": "./src/render.js",
+  "bin": { "readme-in-motion": "cli.js" },
+  "files": ["cli.js", "src", "fonts/OFL.txt"],
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "python3 -m http.server 8000", "test": "node --test" }
+}

@@ -1,0 +1,6 @@
+title: How a page loads
+theme: sunset
+Browser (person) -> CDN -> API (main) -> Database (store)
+API -> Cache (store): 9 of 10 reads
+API -> Queue -> Worker -> Email
+CDN: images and scripts

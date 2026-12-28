@@ -1,0 +1,7 @@
+flowchart LR
+  A([Customer]) --> B[Shop]
+  B --> C{Paid?}
+  C -->|yes| D[Pack]
+  C -->|no| E[Remind]
+  D --> F[(Orders)]
+  E --> B
